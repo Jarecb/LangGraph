@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+langchain-chroma
+pypdf
+python-dotenv
+pytest
+behave
